@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+
+	<title>SYCO | Contact</title>
+
+	<meta name="description" content="Contact SYCO to send ideas or stay updated on youth climbing opportunities.">
+	<meta name="keywords" content="Non-profit Climbing Youth Sports Grassroots Fundraising">
+	<link rel="shortcut icon" href="../build/favicon.ico">
+	<link rel="shortcut icon" href="../build/static/images/favicons/favicon.png" type="image/x-icon">
+	<link rel="apple-touch-icon" href="../build/static/images/favicons/apple-touch-icon.png">
+	<link rel="apple-touch-icon-precomposed" href="../build/static/images/favicons/apple-touch-icon.png">
+	<link href="https://fonts.googleapis.com/css?family=Lato:400,300,700" rel="stylesheet" type="text/css">
+	<link rel="stylesheet" href="//netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+	<link rel="stylesheet" href="../build/static/css/screen.min.css">
+	<link rel="stylesheet" href="../build/static/css/custom.min.css?v=49">
+</head>
+
+<body>
+	<header class="page-header js-header">
+		<div class="page-header__inner">
+			<a class="page-header__logo" href="index.html">
+				<h1>SYCO</h1><span>Supporting Youth Climbing Opportunities Inc.</span>
+			</a>
+			<button class="hamburger" onclick="toggleMobileMenu()" tabindex="-1">☰</button>
+			<nav class="page-header__nav js-nav" id="mobile-nav">
+				<ul>
+					<li>
+						<a class="page-header__nav-link" href="our-work.html">Our Work</a>
+					</li>
+					<li>
+						<a class="page-header__nav-link is-active" href="contact.html">Contact</a>
+					</li>
+					<li>
+						<a class="page-header__nav-link" href="donate.html">Donate</a>
+					</li>
+					<li>
+						<a class="page-header__nav-link" href="team.html">Team</a>
+					</li>
+				</ul>
+			</nav>
+		</div>
+	</header>
+
+	<section class="contact" id="contact">
+		<div class="contact__inner">
+			<h2 class="contact__title">Contact us</h2>
+			<p class="contact__descr">Send us ideas, or sign up to our email list to stay updated!</p>
+			<form class="contact__form" name="contactform" id="contactform" onsubmit="return sendEmail()">
+				<input class="contact__form-input" id="name" type="text" name="name" placeholder="Full Name" required>
+				<input class="contact__form-input" id="email" type="email" name="email" placeholder="john.doe@email.com" required>
+				<textarea class="contact__form-tarea" id="message" name="message" placeholder="Your message" required></textarea>
+				<input class="contact__form-submit" type="submit" name="formSubmit" value="Submit">
+			</form>
+		</div>
+		<div class="contact__card">
+			<div class="contact__card-item tel">914-359-6996</div>
+			<a class="contact__card-item email" href="mailto:info@SYCOclimbing.org">info@SYCOclimbing.org</a>
+			<a class="contact__card-item insta" href="https://www.instagram.com/sycoclimbing"><span>@SYCOclimbing</span></a>
+		</div>
+	</section>
+
+	<footer class="page-footer">
+		<div class="page-footer__inner">
+			<span class="page-footer__copyright">&copy; Copyright 2026 SYCO | Ben Pingilley</span>
+		</div>
+	</footer>
+
+	<script>
+		function sendEmail() {
+			var name = document.getElementById('name').value;
+			var email = document.getElementById('email').value;
+			var message = document.getElementById('message').value;
+
+			var subject = "Website - Contact Us";
+			var body = "Name: " + name + "\n" +
+					  "Email: " + email + "\n" +
+					  "Message: " + message + "\n\n" +
+					  "This message was sent from the SYCO website contact form.";
+
+			window.location.href = "mailto:info@sycoclimbing.org?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+			return false;
+		}
+
+		function toggleMobileMenu() {
+			document.getElementById('mobile-nav').classList.toggle('mobile-open');
+		}
+
+		document.addEventListener('DOMContentLoaded', function() {
+			var mobileNav = document.getElementById('mobile-nav');
+			var hamburger = document.querySelector('.hamburger');
+
+			document.querySelectorAll('#mobile-nav .page-header__nav-link').forEach(function(link) {
+				link.addEventListener('click', function() {
+					mobileNav.classList.remove('mobile-open');
+				});
+			});
+
+			document.addEventListener('click', function(event) {
+				if (!hamburger.contains(event.target)) {
+					mobileNav.classList.remove('mobile-open');
+				}
+			});
+		});
+	</script>
+</body>
+</html>

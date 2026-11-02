@@ -32,7 +32,15 @@
 	z-index: 999;
 }
 
+html {
+	height: auto !important;
+}
+
 body {
+	display: flex !important;
+	flex-direction: column !important;
+	min-height: 100vh !important;
+	height: auto !important;
 	padding-top: 95px !important;
 }
 
@@ -162,6 +170,13 @@ li.portfolio__item div.portfolio__item-caption span {
 	color: #424242;
 }
 
+.page-header__logo h1,
+.page-header__logo span {
+	display: block;
+	margin: 0;
+	padding: 0;
+}
+
 a.page-header__logo:hover {
 	color: #424242;
 }
@@ -184,12 +199,27 @@ a.page-header__logo:hover {
 	padding-right: 8px !important;
 }
 
+.page-header__nav-link:hover {
+	background-color: #919191;
+	color: #fff;
+}
+
+.page-header__nav-link.is-active,
+.page-header__nav-link.is-active:hover {
+	background-color: #474747;
+	color: #fff;
+}
+
 /* Make SYCO in mission title orange */
 .promo__title span {
 	color: #F48030 !important;
 }
 
 /* Make Contact Us title bold and orange */
+.contact {
+	background-color: #fff;
+}
+
 .contact__title {
 	font-weight: bold !important;
 	color: #F48030 !important;
@@ -408,6 +438,8 @@ a.page-header__logo:hover {
 
 /* Center the copyright message horizontally */
 .page-footer {
+	margin-top: auto !important;
+	flex-shrink: 0 !important;
 	text-align: center !important;
 }
 
@@ -479,6 +511,20 @@ a.page-header__logo:hover {
 .contact__form-tarea {
 	width: 400px !important;
 	height: 120px !important;
+}
+
+@media (max-width: 768px) {
+	.contact__form {
+		width: 90% !important;
+		max-width: 90% !important;
+	}
+
+	.contact__form-input,
+	.contact__form-tarea {
+		width: 100% !important;
+		max-width: 100% !important;
+		box-sizing: border-box !important;
+	}
 }
 
 /* Center the Information section */

@@ -7,11 +7,7 @@
 
 	<title>SYCO | Supporting Youth Climbing Opportunities Inc.</title>
 
-	<meta name="description" content="SYCO seeks to improve and maintain the finanical accessibility of the sport of rock climbing to children whose family's would otherwise not be able to afford for them to participate.
-
-	Youth climbing can be very expensive; a youth competition climber can spend upwards of $600 in a single month between gear, competition fees, and program costs. This is unrealistic for many families' budgets. 
-
-	By organizing parent-led, grassroots fundraising, SYCO is able to alleviate the financial burden shouldered by parents of children that want to participate by distributing donations to youth climbers in need - ranging from new climbers who would have never had the opportunity to experience rock climbing otherwise to the competition kid who may need sponsorship for a national competition trip.">
+	<meta name="description" content="SYCO's mission is to make rock climbing financially accessible to kids whose families couldn't otherwise afford it.">
 
 	<meta name="keywords" content="Non-profit Climbing Youth Sports Grassroots Fundraising">
 	<link rel="shortcut icon" href="../build/favicon.ico">
@@ -21,7 +17,7 @@
 	<link href="https://fonts.googleapis.com/css?family=Lato:400,300,700" rel="stylesheet" type="text/css">
 	<link rel="stylesheet" href="//netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
 	<link rel="stylesheet" href="../build/static/css/screen.min.css">
-	<link rel="stylesheet" href="../build/static/css/custom.min.css?v=29">
+	<link rel="stylesheet" href="../build/static/css/custom.min.css?v=49">
 </head>
 
 <body>
@@ -29,7 +25,7 @@
 	<header class="page-header js-header">
 		<div class="page-header__inner">
 			<div class="page-header__logo">
-				<h1>SYCO</h1>&nbsp;<span>Supporting Youth Climbing Opportunities Inc.</span>
+				<h1>SYCO</h1><span>Supporting Youth Climbing Opportunities Inc.</span>
 			</div>
 			<button class="hamburger" onclick="toggleMobileMenu()" tabindex="-1">☰</button>
 			<nav class="page-header__nav js-nav" id="mobile-nav">
@@ -38,7 +34,7 @@
 						<a class="page-header__nav-link" href="our-work.html">Our Work</a>
 					</li>
 					<li>
-						<a class="page-header__nav-link js-anchor js-link" href="#contact">Contact</a>
+						<a class="page-header__nav-link" href="contact.html">Contact</a>
 					</li>
 					<li>
 						<a class="page-header__nav-link" href="donate.html">Donate</a>
@@ -59,71 +55,11 @@
 	<!-- $Promo section-->
 	<section class="promo js-jumbo" id="home">
 		<h2 class="promo__title"><span>SYCO</span>Mission</h2>
-		<p class="promo__descr">SYCO seeks to improve and maintain the financial accessibility of the sport of rock climbing to children whose families would otherwise not be able to afford for them to participate.<br><br>
+		<p class="promo__descr">We aim to make rock climbing financially accessible to kids whose families couldn't otherwise afford it.<br><br>
 
-		Youth climbing can be very expensive; a youth competition climber can spend upwards of $600 in a single month between gear, competition fees, and program costs. This is unrealistic for many families' budgets.<br><br>
+		Youth climbing is expensive. Between gear, program costs, and competition fees, the monthly cost of supporting a young climber can quickly add up to more than many families can manage.<br><br>
 
-		By organizing parent-led, grassroots fundraising, SYCO is able to alleviate the financial burden shouldered by parents of children that want to participate by distributing donations for youth climbers in need - ranging from new climbers who would have never had the opportunity to experience rock climbing otherwise, to the competition kid who may need sponsorship for a national competition trip.</p>
-		<a class="promo__go-next js-anchor" href="#contact">Scroll down</a>
-		<div id="mission-end"></div>
-	</section>
-
-	<!-- $Contact section-->
-	<section class="contact" id="contact">
-		<div class="contact__inner">
-			<h2 class="contact__title">Contact us</h2>
-			<p class="contact__descr">Send us ideas, or sign up to our email list to stay updated!</p>
-			<form class="contact__form" name="contactform" id="contactform" onsubmit="return sendEmail()">
-				<input class="contact__form-input" id="name" type="text" name="name" placeholder="Full Name" required>
-				<input class="contact__form-input" id="email" type="email" name="email" placeholder="john.doe@email.com" required> 
-				<textarea class="contact__form-tarea" id="message" name="message" placeholder="Your message" required></textarea> 
-				<input class="contact__form-submit" type="submit" name="formSubmit" value="Submit">
-			</form>
-			
-			<script>
-			function sendEmail() {
-				var name = document.getElementById('name').value;
-				var email = document.getElementById('email').value;
-				var message = document.getElementById('message').value;
-				
-				var subject = "Website - Contact Us";
-				var body = "Name: " + name + "\n" +
-						  "Email: " + email + "\n" +
-						  "Message: " + message + "\n\n" +
-						  "This message was sent from the SYCO website contact form.";
-				
-				var mailtoLink = "mailto:info@sycoclimbing.org?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
-				
-				window.location.href = mailtoLink;
-				return false;
-			}
-			
-			function toggleMobileMenu() {
-				var nav = document.getElementById('mobile-nav');
-				nav.classList.toggle('mobile-open');
-			}
-			
-			// Hide mobile menu when links are clicked
-			document.addEventListener('DOMContentLoaded', function() {
-				var mobileNavLinks = document.querySelectorAll('#mobile-nav .page-header__nav-link');
-				mobileNavLinks.forEach(function(link) {
-					link.addEventListener('click', function() {
-						var nav = document.getElementById('mobile-nav');
-						nav.classList.remove('mobile-open');
-					});
-				});
-			});
-			</script>
-			
-
-		</div>
-		<div class="contact__card">
-
-			<div class="contact__card-item tel">914-359-6996</div>
-			<a class="contact__card-item email" href="mailto:info@SYCOclimbing.org">info@SYCOclimbing.org</a>
-			<a class="contact__card-item insta" href="https://www.instagram.com/sycoclimbing"><span>@SYCOclimbing</span></a>
-			<br><br><br>
-		</div>
+		Through parent-led, grassroots fundraising, SYCO eases that burden by directing donations to young climbers who need them. That support reaches kids at every stage, from first-timers who would never have had the chance to try climbing to competitive athletes who need help getting to a national championship.</p>
 	</section>
 
 	<!-- $Page footer-->
@@ -134,57 +70,28 @@
 	</footer>
 
 	<script src="../build/static/js/body.min.js"></script>
-    <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
-    <script>
-    	function logSubmit(event) {
-			log.textContent = `Thank you for your interest!`;
+	<script>
+		function toggleMobileMenu() {
+			document.getElementById('mobile-nav').classList.toggle('mobile-open');
 		}
 
-		const form = document.getElementById("form");
-		const log = document.getElementById("log");
-		form.addEventListener("submit", logSubmit);
-
-		// Fix scroll offset for fixed header
 		document.addEventListener('DOMContentLoaded', function() {
-			const header = document.querySelector('.page-header');
-			const headerHeight = header ? header.offsetHeight : 95;
-			
-			// Override anchor link scrolling
-			document.querySelectorAll('a.js-anchor[href^="#"]').forEach(function(anchor) {
-				anchor.addEventListener('click', function(e) {
-					const targetId = this.getAttribute('href');
-					const targetElement = document.querySelector(targetId);
-					
-					if (targetElement) {
-						e.preventDefault();
-						
-						// Calculate position to hide gray section completely
-						const targetPosition = targetElement.offsetTop - headerHeight - 50;
-						
-						// Use jQuery animate if available, otherwise native scroll
-						if (typeof $ !== 'undefined') {
-							$('html,body').animate({
-								scrollTop: targetPosition
-							}, 1000);
-						} else {
-							window.scrollTo({
-								top: targetPosition,
-								behavior: 'smooth'
-							});
-						}
-					}
+			var mobileNav = document.getElementById('mobile-nav');
+			var hamburger = document.querySelector('.hamburger');
+
+			document.querySelectorAll('#mobile-nav .page-header__nav-link').forEach(function(link) {
+				link.addEventListener('click', function() {
+					mobileNav.classList.remove('mobile-open');
 				});
 			});
-			
-			// Disable all navigation highlighting during scroll
-			window.addEventListener('scroll', function() {
-				// Remove active class from all navigation links when scrolling
-				document.querySelectorAll('.page-header__nav-link').forEach(function(link) {
-					link.classList.remove('is-active');
-				});
+
+			document.addEventListener('click', function(event) {
+				if (!hamburger.contains(event.target)) {
+					mobileNav.classList.remove('mobile-open');
+				}
 			});
 		});
-    </script>
+	</script>
 
 
 </body>
