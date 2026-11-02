@@ -150,13 +150,15 @@ li.portfolio__item div.portfolio__item-caption span {
 	display: flex !important;
 	justify-content: center !important;
 	align-items: center !important;
-	gap: 80px !important;
+	gap: 28px !important;
 	width: 100% !important;
 	height: 100% !important;
 }
 
 .page-header__logo {
 	margin: 0 !important;
+	flex-shrink: 0 !important;
+	white-space: nowrap !important;
 	color: #424242;
 }
 
@@ -166,11 +168,20 @@ a.page-header__logo:hover {
 
 .page-header__nav {
 	margin: 0 !important;
+	flex-shrink: 0 !important;
+}
+
+.page-header__nav ul {
+	display: flex !important;
+	flex-wrap: nowrap !important;
+	align-items: center !important;
 }
 
 .page-header__nav-link {
 	font-weight: bold !important;
 	font-size: 18px !important;
+	padding-left: 8px !important;
+	padding-right: 8px !important;
 }
 
 /* Make SYCO in mission title orange */
@@ -766,6 +777,165 @@ a.page-header__logo:hover {
 	color: #474747;
 }
 
+.work-page {
+	max-width: 880px;
+	margin: 0 auto;
+	padding: 48px 24px 80px;
+}
+
+.work-title {
+	margin-bottom: 28px;
+	font-size: 26px;
+	font-weight: 700;
+	line-height: 1.2;
+	color: #F48030;
+}
+
+.work-columns {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+}
+
+.work-column:first-child {
+	padding-right: 48px;
+}
+
+.work-column {
+	display: flex;
+	flex-direction: column;
+}
+
+.work-column > .work-column__link,
+.work-column > .work-column__link-wrap {
+	align-self: flex-start;
+}
+
+.work-column + .work-column {
+	border-left: 1px solid #e6e6e6;
+	padding-left: 48px;
+}
+
+.work-column__title {
+	margin-bottom: 12px;
+	font-size: 22px;
+	font-weight: 700;
+	line-height: 1.3;
+	color: #474747;
+}
+
+.work-column__text {
+	margin-bottom: 20px;
+	font-size: 16px;
+	line-height: 1.55;
+	color: #474747;
+}
+
+.work-column__link {
+	display: inline-block;
+	padding: 12px 24px;
+	background-color: #F48030;
+	font-family: "Lato", sans-serif;
+	font-size: 15px;
+	font-weight: 700;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+	text-decoration: none;
+	color: #fff;
+}
+
+.work-column__link:hover {
+	background-color: #474747;
+	color: #fff;
+}
+
+.work-column__link-wrap {
+	position: relative;
+	display: inline-block;
+	cursor: not-allowed;
+}
+
+.work-column__tooltip {
+	position: absolute;
+	left: calc(100% + 10px);
+	top: 50%;
+	transform: translateY(-50%);
+	padding: 8px 10px;
+	background-color: #474747;
+	font-family: "Lato", sans-serif;
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 1.3;
+	letter-spacing: 0;
+	text-transform: none;
+	white-space: nowrap;
+	color: #fff;
+	visibility: hidden;
+}
+
+.work-column__link-wrap:hover .work-column__tooltip {
+	visibility: visible;
+}
+
+.work-column__link--disabled,
+.work-column__link--disabled:hover {
+	border: none;
+	background-color: #c8c8c8;
+	color: #fff;
+	pointer-events: none;
+	cursor: not-allowed;
+	appearance: none;
+}
+
+.work-column__divider {
+	margin: 24px 0;
+	border: none;
+	border-top: 1px solid #e6e6e6;
+}
+
+.work-column__text--after {
+	margin-top: 0;
+	margin-bottom: 24px;
+}
+
+.work-embed {
+	margin-top: 0;
+	margin-bottom: 24px;
+	max-width: 100%;
+}
+
+.work-embed blockquote.instagram-media {
+	display: none;
+}
+
+.work-embed .instagram-media {
+	margin: 0 !important;
+	min-width: 0 !important;
+	width: 100% !important;
+	max-width: 100% !important;
+}
+
+@media (max-width: 640px) {
+	.work-page {
+		padding: 32px 20px 64px;
+	}
+
+	.work-columns {
+		grid-template-columns: 1fr;
+		row-gap: 40px;
+	}
+
+	.work-column:first-child {
+		padding-right: 0;
+	}
+
+	.work-column + .work-column {
+		border-left: none;
+		padding-left: 0;
+		border-top: 1px solid #e6e6e6;
+		padding-top: 40px;
+	}
+}
+
 @media (max-width: 640px) {
 	.team-page {
 		padding: 32px 20px 64px;
@@ -815,6 +985,128 @@ a.page-header__logo:hover {
 
 	.team-past__person--photo .team-card__bio {
 		text-align: left;
+	}
+}
+
+.donate-page {
+	max-width: 1080px;
+	margin: 0 auto;
+	padding: 48px 24px 80px;
+}
+
+.donate-heading {
+	margin-bottom: 12px;
+	font-size: 26px;
+	font-weight: 700;
+	line-height: 1.2;
+	color: #F48030;
+	text-align: center;
+}
+
+.donate-lead {
+	margin: 0 auto 48px;
+	max-width: 640px;
+	font-size: 16px;
+	line-height: 1.55;
+	color: #474747;
+	text-align: center;
+}
+
+.donate-columns {
+	display: grid;
+	grid-template-columns: 1fr 1fr 1fr;
+}
+
+.donate-column {
+	display: flex;
+	flex-direction: column;
+	padding: 0 36px;
+}
+
+.donate-column:first-child {
+	padding-left: 0;
+}
+
+.donate-column:last-child {
+	padding-right: 0;
+}
+
+.donate-column + .donate-column {
+	border-left: 1px solid #e6e6e6;
+}
+
+.donate-column__title {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	margin-bottom: 16px;
+	font-size: 26px;
+	font-weight: 700;
+	line-height: 1.2;
+	color: #F48030;
+}
+
+.donate-column__logo {
+	display: block;
+	height: 28px;
+	width: auto;
+	flex: none;
+}
+
+.donate-column__text {
+	margin-bottom: 20px;
+	font-size: 16px;
+	line-height: 1.55;
+	color: #474747;
+}
+
+.donate-column__address {
+	margin: 0;
+	font-style: normal;
+	font-size: 16px;
+	font-weight: 700;
+	line-height: 1.55;
+	color: #474747;
+}
+
+.donate-column__link {
+	display: inline-block;
+	margin-top: auto;
+	align-self: flex-start;
+	padding: 12px 24px;
+	background-color: #F48030;
+	font-family: "Lato", sans-serif;
+	font-size: 15px;
+	font-weight: 700;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+	text-decoration: none;
+	color: #fff;
+}
+
+.donate-column__link:hover {
+	background-color: #474747;
+	color: #fff;
+}
+
+@media (max-width: 800px) {
+	.donate-page {
+		padding: 32px 20px 64px;
+	}
+
+	.donate-columns {
+		grid-template-columns: 1fr;
+	}
+
+	.donate-column {
+		padding: 0;
+	}
+
+	.donate-column + .donate-column {
+		border-left: none;
+		margin-top: 40px;
+		padding-top: 40px;
+		border-top: 1px solid #e6e6e6;
 	}
 }
 

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+
+	<title>SYCO | Our Work</title>
+
+	<meta name="description" content="SYCO scholarships for youth climbers and youth organizations introducing new people to climbing.">
+	<meta name="keywords" content="Non-profit Climbing Youth Sports Grassroots Fundraising">
+	<link rel="shortcut icon" href="../build/favicon.ico">
+	<link rel="shortcut icon" href="../build/static/images/favicons/favicon.png" type="image/x-icon">
+	<link rel="apple-touch-icon" href="../build/static/images/favicons/apple-touch-icon.png">
+	<link rel="apple-touch-icon-precomposed" href="../build/static/images/favicons/apple-touch-icon.png">
+	<link href="https://fonts.googleapis.com/css?family=Lato:400,300,700" rel="stylesheet" type="text/css">
+	<link rel="stylesheet" href="//netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+	<link rel="stylesheet" href="../build/static/css/screen.min.css">
+	<link rel="stylesheet" href="../build/static/css/custom.min.css?v=40">
+</head>
+
+<body>
+	<header class="page-header js-header">
+		<div class="page-header__inner">
+			<a class="page-header__logo" href="index.html">
+				<h1>SYCO</h1>&nbsp;<span>Supporting Youth Climbing Opportunities Inc.</span>
+			</a>
+			<button class="hamburger" onclick="toggleMobileMenu()" tabindex="-1">☰</button>
+			<nav class="page-header__nav js-nav" id="mobile-nav">
+				<ul>
+					<li>
+						<a class="page-header__nav-link is-active" href="our-work.html">Our Work</a>
+					</li>
+					<li>
+						<a class="page-header__nav-link" href="index.html#contact">Contact</a>
+					</li>
+					<li>
+						<a class="page-header__nav-link" href="donate.html">Donate</a>
+					</li>
+					<li>
+						<a class="page-header__nav-link" href="team.html">Team</a>
+					</li>
+				</ul>
+			</nav>
+		</div>
+	</header>
+
+	<main class="work-page">
+		<div class="work-columns">
+			<section class="work-column">
+				<h2 class="work-title">Scholarships</h2>
+				<p class="work-column__text work-column__text--after">Climbing shouldn’t depend on what a family can afford. Since its founding, SYCO has supported eight families of young climbers across Westchester County and New York City, helping cover gear, gym memberships, coaching, competition fees, and travel to events. Today, we’re funding partial scholarships for four athletes, three in Westchester and one in Manhattan, and we’re working to reach more.</p>
+				<hr class="work-column__divider">
+				<h3 class="work-column__title">Apply for a climbing scholarship</h3>
+				<p class="work-column__text">Apply for financial assistance for gym dues, team fees, equipment, competition entry, or travel.</p>
+				<a class="work-column__link" href="https://docs.google.com/forms/d/e/1FAIpQLSf0e3AehSZJqfjs5IX5MQPyqWRIrI3Ba_DvhHLp8Df4LmmlDA/viewform" target="_blank" rel="noopener noreferrer">Apply</a>
+			</section>
+			<section class="work-column">
+				<h2 class="work-title">Community Outreach</h2>
+				<p class="work-column__text work-column__text--after">SYCO works to open rock climbing to young people from every background, so that cost is never the reason a kid can’t take part. By partnering with established youth bureaus and community organizations, we bring young people into a world many have never experienced, where they can try something new and push themselves physically and mentally.</p>
+				<hr class="work-column__divider">
+				<h3 class="work-column__title">Introduce a youth organization</h3>
+				<p class="work-column__text">Apply for a youth organization introducing new people to climbing.</p>
+				<span class="work-column__link-wrap">
+					<button class="work-column__link work-column__link--disabled" type="button" disabled aria-describedby="outreach-apply-tip">Introduce</button>
+					<span class="work-column__tooltip" id="outreach-apply-tip" role="tooltip">Currently working on the form</span>
+				</span>
+				<hr class="work-column__divider">
+				<div class="work-embed">
+					<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DbeS8hpxoGD/" data-instgrm-version="14"></blockquote>
+				</div>
+			</section>
+		</div>
+	</main>
+
+	<footer class="page-footer">
+		<div class="page-footer__inner">
+			<span class="page-footer__copyright">&copy; Copyright 2026 SYCO | Ben Pingilley</span>
+		</div>
+	</footer>
+
+	<script async src="https://www.instagram.com/embed.js"></script>
+	<script>
+		function toggleMobileMenu() {
+			document.getElementById('mobile-nav').classList.toggle('mobile-open');
+		}
+
+		document.addEventListener('DOMContentLoaded', function() {
+			var mobileNav = document.getElementById('mobile-nav');
+			var hamburger = document.querySelector('.hamburger');
+
+			document.querySelectorAll('#mobile-nav .page-header__nav-link').forEach(function(link) {
+				link.addEventListener('click', function() {
+					mobileNav.classList.remove('mobile-open');
+				});
+			});
+
+			document.addEventListener('click', function(event) {
+				if (!hamburger.contains(event.target)) {
+					mobileNav.classList.remove('mobile-open');
+				}
+			});
+		});
+	</script>
+</body>
+</html>

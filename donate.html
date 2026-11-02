@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+
+	<title>SYCO | Donate</title>
+
+	<meta name="description" content="Donate to SYCO by PayPal, CheddarUp, or check to support youth climbers.">
+	<meta name="keywords" content="Non-profit Climbing Youth Sports Grassroots Fundraising">
+	<link rel="shortcut icon" href="../build/favicon.ico">
+	<link rel="shortcut icon" href="../build/static/images/favicons/favicon.png" type="image/x-icon">
+	<link rel="apple-touch-icon" href="../build/static/images/favicons/apple-touch-icon.png">
+	<link rel="apple-touch-icon-precomposed" href="../build/static/images/favicons/apple-touch-icon.png">
+	<link href="https://fonts.googleapis.com/css?family=Lato:400,300,700" rel="stylesheet" type="text/css">
+	<link rel="stylesheet" href="//netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+	<link rel="stylesheet" href="../build/static/css/screen.min.css">
+	<link rel="stylesheet" href="../build/static/css/custom.min.css?v=42">
+</head>
+
+<body>
+	<header class="page-header js-header">
+		<div class="page-header__inner">
+			<a class="page-header__logo" href="index.html">
+				<h1>SYCO</h1>&nbsp;<span>Supporting Youth Climbing Opportunities Inc.</span>
+			</a>
+			<button class="hamburger" onclick="toggleMobileMenu()" tabindex="-1">☰</button>
+			<nav class="page-header__nav js-nav" id="mobile-nav">
+				<ul>
+					<li>
+						<a class="page-header__nav-link" href="our-work.html">Our Work</a>
+					</li>
+					<li>
+						<a class="page-header__nav-link" href="index.html#contact">Contact</a>
+					</li>
+					<li>
+						<a class="page-header__nav-link is-active" href="donate.html">Donate</a>
+					</li>
+					<li>
+						<a class="page-header__nav-link" href="team.html">Team</a>
+					</li>
+				</ul>
+			</nav>
+		</div>
+	</header>
+
+	<main class="donate-page">
+		<h2 class="donate-heading">Donate</h2>
+		<p class="donate-lead">Your gift helps young climbers cover gear, gym time, coaching, competition fees, and travel. Choose the way that works best for you.</p>
+		<div class="donate-columns">
+			<section class="donate-column">
+				<h3 class="donate-column__title"><img class="donate-column__logo" src="../build/static/images/paypal-logo.svg" alt="">PayPal</h3>
+				<p class="donate-column__text">Donate online with PayPal.</p>
+				<a class="donate-column__link" href="https://www.paypal.com/donate/?business=info%40sycoclimbing.org&amp;currency_code=USD&amp;item_name=Support%20SYCO%20Youth%20Climbers" target="_blank" rel="noopener noreferrer" aria-label="Donate with PayPal">Donate</a>
+			</section>
+			<section class="donate-column">
+				<h3 class="donate-column__title"><img class="donate-column__logo" src="../build/static/images/cheddarup-logo.svg" alt="">CheddarUp</h3>
+				<p class="donate-column__text">Donate through our CheddarUp fundraiser.</p>
+				<a class="donate-column__link" href="https://my.cheddarup.com/c/open-donations-72740/items" target="_blank" rel="noopener noreferrer" aria-label="Donate with CheddarUp">Donate</a>
+			</section>
+			<section class="donate-column">
+				<h3 class="donate-column__title"><img class="donate-column__logo" src="../build/static/images/check-logo.svg" alt="">Check</h3>
+				<p class="donate-column__text">Make your check payable to Supporting Youth Climbing Opportunities, Inc. and mail it to:</p>
+				<address class="donate-column__address">
+					Supporting Youth Climbing Opportunities<br>
+					4 Taylor Rd<br>
+					Elmsford, NY 10523
+				</address>
+			</section>
+		</div>
+	</main>
+
+	<footer class="page-footer">
+		<div class="page-footer__inner">
+			<span class="page-footer__copyright">&copy; Copyright 2026 SYCO | Ben Pingilley</span>
+		</div>
+	</footer>
+
+	<script>
+		function toggleMobileMenu() {
+			document.getElementById('mobile-nav').classList.toggle('mobile-open');
+		}
+
+		document.addEventListener('DOMContentLoaded', function() {
+			var mobileNav = document.getElementById('mobile-nav');
+			var hamburger = document.querySelector('.hamburger');
+
+			document.querySelectorAll('#mobile-nav .page-header__nav-link').forEach(function(link) {
+				link.addEventListener('click', function() {
+					mobileNav.classList.remove('mobile-open');
+				});
+			});
+
+			document.addEventListener('click', function(event) {
+				if (!hamburger.contains(event.target)) {
+					mobileNav.classList.remove('mobile-open');
+				}
+			});
+		});
+	</script>
+</body>
+</html>
